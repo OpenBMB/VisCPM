@@ -20,7 +20,7 @@ MODEL_NAME=ft_viscpm_chat
 
 OPTS=""
 # OPTS+=" --data_path ${DATA_PATH}"
-OPTS+=" --img_path ${IMG_DIR}"
+OPTS+=" --image_path ${IMG_DIR}"
 OPTS+=" --text_path ${TEXT_DIR}"
 OPTS+=" --llm_path ${LLM_PATH}"
 OPTS+=" --exp_name ${MODEL_NAME}"
